@@ -1,4 +1,4 @@
-import { Server, Zap, Cpu, ArrowRight } from 'lucide-react';
+import { Server, Layout, Cpu, ArrowRight } from 'lucide-react';
 
 const Hero = () => {
   const handleScrollToProjects = () => {
@@ -20,8 +20,8 @@ const Hero = () => {
             <span className="hero-tag-text">Backend Development</span>
           </div>
           <div className="hero-tag">
-            <Zap size={18} />
-            <span className="hero-tag-text">Real-time Systems</span>
+            <Layout size={18} />
+            <span className="hero-tag-text">System Design</span>
           </div>
           <div className="hero-tag">
             <Cpu size={18} />

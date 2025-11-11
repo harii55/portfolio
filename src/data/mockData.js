@@ -101,8 +101,10 @@ export const skillsData = [
       'Spring Boot',
       'FastAPI',
       'REST',
+      'GraphQL',
       'WebSockets',
-    ],
+      'gRPC',
+      ],
   },
   {
     category: 'Databases',
@@ -112,21 +114,21 @@ export const skillsData = [
   {
     category: 'Cloud & DevOps',
     icon: Cloud,
-    technologies: ['AWS (EC2, S3)', 'Git', 'GitHub', 'Linux (Bash)', 'Postman'],
+    technologies: ['AWS Basics (EC2, S3)', 'Git', 'GitHub', 'Linux (Bash)', 'Postman', 'Docker'],
   },
   {
     category: 'Programming Languages',
     icon: Terminal,
-    technologies: ['Java', 'Python', 'JavaScript', 'TypeScript'],
+    technologies: ['Java', 'Python'],
   },
   {
     category: 'AI/ML & Integration',
     icon: Brain,
-    technologies: ['LLM APIs', 'Gemini API', 'OCR', 'STT', 'TTS', 'WebSocket Integration'],
+    technologies: ['LLM APIs', 'OCR', 'STT', 'TTS', 'LangChain', 'RAG'],
   },
   {
     category: 'CS Foundations',
     icon: BookOpen,
-    technologies: ['DSA', 'System Design', 'OOP', 'OS', 'Networks'],
+    technologies: ['DSA', 'System Design', 'OOP', 'OS Basics', 'Computer Networks'],
   },
 ];

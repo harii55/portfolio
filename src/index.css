@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&display=swap');
 
 :root {
   /* Light mode */
@@ -73,23 +74,12 @@ body {
   margin: 0;
 }
 
-/* Complete Decorative Border Outline */
-.border-frame {
+/* Navbar Styles */
+.navbar {
   position: fixed;
   top: 0;
   left: 0;
   right: 0;
-  bottom: 0;
-  pointer-events: none;
-  z-index: 1000;
-  border: 4px solid var(--accent);
-  opacity: 0.5;
-}
-
-/* Navbar Styles */
-.navbar {
-  position: sticky;
-  top: 0;
   z-index: 50;
   backdrop-filter: blur(12px);
   background-color: var(--bg);
@@ -117,7 +107,12 @@ body {
 .navbar-logo {
   font-size: 1.25rem;
   font-weight: 700;
-  color: var(--text);
+  background: linear-gradient(0deg, #e65656 0%, #e76161 50%, #b94a4a 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 3s ease-in-out infinite;
 }
 
 .navbar-desktop {
@@ -160,6 +155,10 @@ body {
   border: 1px solid var(--border);
   cursor: pointer;
   transition: transform 0.3s;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .navbar-theme-btn:hover {
@@ -232,9 +231,8 @@ body {
 .hero-section {
   min-height: 100vh;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: center;
-  padding: 4rem 1rem 1rem;
   background-color: var(--bg);
   width: 100%;
   overflow-x: hidden;
@@ -247,13 +245,22 @@ body {
   width: 100%;
   padding: 0 1rem;
   animation: fadeUp 0.8s ease-out;
+  margin-top: 10rem;
 }
 
 .hero-title {
   font-size: 3rem;
-  font-weight: 700;
+  font-weight: 900;
   margin-bottom: 1.5rem;
-  color: var(--text);
+  font-family:  system-ui, sans-serif;
+  background: linear-gradient(90deg, #804444 0%, #ec6262 50%, #844c4c 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 7s ease-in-out infinite;
+  text-shadow: 0 0 30px rgba(230, 104, 104, 0.3);
+  letter-spacing: -0.02em;
 }
 
 .hero-subtitle {
@@ -318,6 +325,18 @@ body {
   }
 }
 
+@keyframes shimmer {
+  0% {
+    background-position: 0% center;
+  }
+  50% {
+    background-position: 100% center;
+  }
+  100% {
+    background-position: 0% center;
+  }
+}
+
 /* Section Styles */
 .section {
   padding: 5rem 1rem;
@@ -343,7 +362,8 @@ body {
   font-weight: 700;
   margin-bottom: 1rem;
   color: var(--text);
-}
+  /* color: #9BAAF0 */  
+  }
 
 .section-description {
   font-size: 1rem;
@@ -635,96 +655,20 @@ body {
   line-height: 1.75;
 }
 
-.about-image-card {
-  background-color: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 1rem;
-  padding: 2rem;
+.about-illustration {
   display: flex;
-  flex-direction: column;
-  align-items: center;
+  align-items: flex-start;
   justify-content: center;
-  min-height: 350px;
+  margin-top: -5.1rem;
 }
 
-.image-upload-container {
+.illustration-image {
   width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+  max-width: 400px;
+  height: auto;
+  object-fit: contain;
 }
 
-.upload-label {
-  width: 300px;
-  height: 300px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border: 2px dashed var(--border);
-  border-radius: 50%;
-  cursor: pointer;
-  transition: all 0.3s;
-}
-
-.upload-label:hover {
-  border-color: var(--accent);
-  background-color: rgba(99, 102, 241, 0.05);
-}
-
-.upload-placeholder {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 1rem;
-  color: var(--muted);
-}
-
-.upload-icon {
-  width: 3rem;
-  height: 3rem;
-  color: var(--accent);
-}
-
-.upload-text {
-  font-size: 1.125rem;
-  font-weight: 500;
-}
-
-.hidden-input {
-  display: none;
-}
-
-.image-preview {
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 1rem;
-}
-
-.preview-image {
-  width: 300px;
-  height: 300px;
-  object-fit: cover;
-  border-radius: 50%;
-  border: 2px solid var(--border);
-}
-
-.change-image-btn {
-  padding: 0.75rem 1.5rem;
-  background-color: var(--accent);
-  color: white;
-  border: none;
-  border-radius: 0.5rem;
-  font-weight: 500;
-  cursor: pointer;
-  transition: all 0.3s;
-}
-
-.change-image-btn:hover {
-  background-color: #4f46e5;
-  transform: translateY(-2px);
-}
 
 .about-resume-btn {
   display: inline-flex;

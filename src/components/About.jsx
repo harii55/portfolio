@@ -1,22 +1,4 @@
-
-import { useState } from 'react';
-
 const About = () => {
-  const [image, setImage] = useState(null);
-  const [preview, setPreview] = useState(null);
-
-  const handleImageChange = (e) => {
-    const file = e.target.files[0];
-    if (file) {
-      setImage(file);
-      const reader = new FileReader();
-      reader.onloadend = () => {
-        setPreview(reader.result);
-      };
-      reader.readAsDataURL(file);
-    }
-  };
-
   return (
     <section className="section">
       <div className="about-container">
@@ -27,7 +9,7 @@ const About = () => {
         <div className="about-layout">
           <div className="about-content">
             <p className="about-text">
-              I'm a Full Stack Developer deeply interested in backend systems. I enjoy learning new skills, experimenting with ideas, and turning them into projects that are both useful and meaningful. For me, coding is part of a larger journey of self-development!
+              I'm Hariny, a Full Stack Developer deeply interested in backend systems. I enjoy learning new skills, experimenting with ideas, and turning them into projects that are both useful and meaningful. For me, coding is part of a larger journey of self-development!
             </p>
 
             <p className="about-text">
@@ -35,46 +17,12 @@ const About = () => {
             </p>
           </div>
 
-          <div className="about-image-card">
-            <div className="image-upload-container">
-              {preview ? (
-                <div className="image-preview">
-                  <img src={preview} alt="Profile" className="preview-image" />
-                  <button 
-                    className="change-image-btn"
-                    onClick={() => document.getElementById('image-input').click()}
-                  >
-                    Change Image
-                  </button>
-                </div>
-              ) : (
-                <label htmlFor="image-input" className="upload-label">
-                  <div className="upload-placeholder">
-                    <svg 
-                      className="upload-icon" 
-                      fill="none" 
-                      stroke="currentColor" 
-                      viewBox="0 0 24 24"
-                    >
-                      <path 
-                        strokeLinecap="round" 
-                        strokeLinejoin="round" 
-                        strokeWidth={2} 
-                        d="M12 4v16m8-8H4" 
-                      />
-                    </svg>
-                    <span className="upload-text">Upload Image</span>
-                  </div>
-                </label>
-              )}
-              <input
-                id="image-input"
-                type="file"
-                accept="image/*"
-                onChange={handleImageChange}
-                className="hidden-input"
-              />
-            </div>
+          <div className="about-illustration">
+            <img 
+              src="/pic.png" 
+              alt="Developer Illustration" 
+              className="illustration-image" 
+            />
           </div>
         </div>
       </div>

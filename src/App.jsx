@@ -25,9 +25,6 @@ function App() {
 
   return (
     <div className="app-container">
-      {/* Complete decorative border frame */}
-      <div className="border-frame"></div>
-      
       <Navbar darkMode={darkMode} setDarkMode={setDarkMode} />
       <Hero />
       <About />
