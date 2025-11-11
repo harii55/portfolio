@@ -9,7 +9,7 @@ const About = () => {
         <div className="about-layout">
           <div className="about-content">
             <p className="about-text">
-              I'm Hariny, a Full Stack Developer deeply interested in backend systems. I enjoy learning new skills, experimenting with ideas, and turning them into projects that are both useful and meaningful. For me, coding is part of a larger journey of self-development!
+              I'm a Full Stack Developer deeply interested in backend systems. I enjoy learning new skills, experimenting with ideas, and turning them into projects that are both useful and meaningful. For me, coding is part of a larger journey of self-development!
             </p>
 
             <p className="about-text">
