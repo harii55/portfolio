@@ -11,13 +11,13 @@ const Hero = () => {
         <h1 className="hero-title">Hariny Patel</h1>
         
         <p className="hero-subtitle">
-          Backend-focused Full Stack Developer | CS Undergrad
+          Full Stack Developer | CS Undergrad
         </p>
 
         <div className="hero-tags">
           <div className="hero-tag">
             <Server size={18} />
-            <span className="hero-tag-text">Backend Development</span>
+            <span className="hero-tag-text">Full Stack Development</span>
           </div>
           <div className="hero-tag">
             <Layout size={18} />

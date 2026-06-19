@@ -1,10 +1,9 @@
-import { Mail, Github, Linkedin, Twitter } from 'lucide-react';
+import { Mail, Github, Linkedin } from 'lucide-react';
 
 const Contact = () => {
   const email = 'harinypatel@gmail.com';
   const github = 'https://github.com/harii55';
   const linkedin = 'https://www.linkedin.com/in/harinypatel';
-  const twitter = 'https://twitter.com/harinypatel';
   const gmailCompose = `https://mail.google.com/mail/?view=cm&fs=1&to=${email}`;
 
   return (
@@ -31,14 +30,6 @@ const Contact = () => {
             className="contact-social-link"
           >
             <Linkedin size={24} />
-          </a>
-          <a
-            href={twitter}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="contact-social-link"
-          >
-            <Twitter size={24} />
           </a>
           <a
             href={`mailto:${email}`}

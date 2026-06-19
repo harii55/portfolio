@@ -9,11 +9,11 @@ const About = () => {
         <div className="about-layout">
           <div className="about-content">
             <p className="about-text">
-              I'm a Full Stack Developer deeply interested in backend systems. I enjoy learning new skills, experimenting with ideas, and turning them into projects that are both useful and meaningful. For me, coding is part of a larger journey of self-development!
+              I'm a Full Stack Developer who enjoys learning new skills, experimenting with ideas, and turning them into projects that are both useful and meaningful. For me, coding is part of a larger journey of self-development!
             </p>
 
             <p className="about-text">
-              Currently, I'm working on NeroSpatial, where we're building spatially aware AI tutors, brought to life through smart glasses and interactive toys. I handle the Backend and AI Infrastructure, ensuring our systems remain scalable and reliable as we bring intelligent learning experiences to the real world.
+              Currently, I'm working on NeroSpatial, where we're building spatially aware AI tutors, brought to life through smart glasses and interactive toys. I work on AI infrastructure and system design, ensuring our systems remain scalable and reliable as we bring intelligent learning experiences to the real world.
             </p>
           </div>
 

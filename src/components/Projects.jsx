@@ -28,7 +28,7 @@ const Projects = () => {
         <div className="section-header">
           <h2 className="section-title">My Projects</h2>
           <p className="section-description">
-            A collection of projects I've been working on—from real-time chat applications to AI-powered backends.
+            A collection of projects I've been working on—from real-time chat applications to AI-powered tools.
           </p>
           <p className="section-meta">
             Showing {filteredProjects.length} repositories
